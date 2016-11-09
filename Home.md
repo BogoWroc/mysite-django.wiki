@@ -34,7 +34,7 @@ python manage.py check
 
 * Generate database migration content
 
- python manage.py makemigrations
+python manage.py makemigrations
 
 * Generate migration SQL
 
