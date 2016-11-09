@@ -6,6 +6,7 @@ https://travis-ci.org/
 
 # Basic commands
 * Create new project 
+
 django-admin startproject <project-name>
 * Prepare and init database structure
 python manage.py migrate
